@@ -1,0 +1,28 @@
+body {
+    background-color: aquamarine;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#pantalla {
+    width: 100vw;
+    height: 100vh;
+    cursor: crosshair;
+}
+
+#contador {
+    background-color: black;
+    color: white;
+    font-size: x-large;
+    text-align: center;
+    padding: 10px;
+}
+
+#objetivo {
+    background-image: url(img/punto.png);
+    width: 100px;
+    height: 100px;
+    background-size: contain;
+    position: absolute; /* necesario para mover */
+    border-radius: 50%;
+    transition: 0.1s;
+}
